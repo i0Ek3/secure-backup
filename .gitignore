@@ -1,0 +1,33 @@
+# =========================================
+# COMMON
+# =========================================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.bak
+*.temp
+
+# ENV files
+.env
+.env.*
+*.secret
+
+# Git
+.gitmodules
+.svn/
+
+# System
+.idea/
+.vscode/
+*.iml
+
+# Project
+*.zst
+*.tar.gz
+*.tar
+keys/
+logs/
+output/
+snapshots/
