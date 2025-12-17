@@ -1,6 +1,6 @@
 # secure-backup
 
-Backup your data securely.
+Back up your data securely and professionally
 
 ## Quick Start
 
@@ -27,6 +27,8 @@ grep "public key" backup.key | awk '{print $4}' > backup.pub
 ```
 
 ### Configure rclone → Nextcloud
+
+> If you have set up a local synchronization directory for Nextcloud, you do not need to perform this step. Just configure the $SYNC_PATH in the next step.
 
 ```bash
 rclone config
