@@ -44,8 +44,6 @@ rclone config
 rclone ls nextcloud:
 ```
 
-## Backup & Restore
-
 ### Configure Path Variables
 
 - `config.sh`
@@ -55,7 +53,7 @@ rclone ls nextcloud:
 - `backup.sh`
     - The script will create a compressed and age-encrypted archive named like `vault_YYYY-MM-DD_HH-MM-SS.tar.zst.age` in `LOCAL_BACKUP_DIR`, then move that file into `SYNC_PATH` (it will create the directory if missing).
 
-### Run
+### Backup & Restore
 
 ```bash
 # backup
